@@ -1,0 +1,10 @@
+# ignore env + venv
+.env
+.venv/
+
+# ignore everything inside app
+app/*
+
+# BUT allow these specific files
+!app/web_app_test.py
+!app/prompt.txt
